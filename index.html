@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1>Tic Tac Toe vs AI</h1>
+    <div class="theme-toggle">
+      <button id="toggle-theme">Toggle Dark Mode</button>
+    </div>
+
+    <div class="board-options">
+      <label for="board-size">Select Board Size:</label>
+      <select id="board-size">
+        <option value="3">3x3</option>
+        <option value="4">4x4</option>
+        <option value="5">5x5</option>
+      </select>
+    </div>
+
+    <div class="scoreboard">
+      <span>You: <span id="player-score">0</span></span>
+      <span>AI: <span id="ai-score">0</span></span>
+    </div>
+
+    <div id="board"></div>
+    <div id="status"></div>
+    <button id="reset">Restart Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

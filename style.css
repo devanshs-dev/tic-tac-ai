@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f0f0;
+    color: #222;
+    text-align: center;
+    padding-top: 30px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  body.dark-mode {
+    background-color: #222;
+    color: #fff;
+  }
+  
+  h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+  }
+  
+  .theme-toggle button, #reset {
+    font-size: 1.2em;
+    margin: 20px 0;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .theme-toggle button:hover, #reset:hover {
+    background-color: #0056b3;
+  }
+  
+  .board-options {
+    margin: 20px;
+  }
+  
+  .board-options select {
+    padding: 10px;
+    font-size: 1.2em;
+    border-radius: 8px;
+    border: 2px solid #007bff;
+  }
+  
+  .scoreboard {
+    margin: 20px;
+    font-size: 1.5em;
+  }
+  
+  #board {
+    display: grid;
+    margin-top: 20px;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .cell {
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    font-size: 50px; /* Increase font size for clarity */
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    color: #333; /* Default text color */
+  }
+  
+  .cell:hover {
+    background-color: #e6f7ff;
+    transform: scale(1.05);
+  }
+  
+  .cell.played {
+    animation: pop 0.3s ease;
+  }
+  
+  .cell.X {
+    color: #ff4d4d; 
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4); 
+  }
+  
+  .cell.O {
+    color: #4d94ff; 
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4); 
+  }
+  
+  #status {
+    font-size: 1.2em;
+    margin-top: 10px;
+  }
+  
+  @keyframes pop {
+    0% {
+      transform: scale(0.7);
+      opacity: 0.3;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
